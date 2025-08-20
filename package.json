@@ -22,7 +22,7 @@
     "webpack",
     "source-maps"
   ],
-  "author": "",
+  "author": "Gaurav Vishwakarma",
   "license": "MIT",
   "dependencies": {
     "playwright": "^1.54.2"
@@ -37,10 +37,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/your-username/sourcethecode.git"
+    "url": "git+https://github.com/gv211432/sourcethecode.git"
   },
   "bugs": {
-    "url": "https://github.com/your-username/sourcethecode/issues"
+    "url": "https://github.com/gv211432/sourcethecode/issues"
   },
-  "homepage": "https://github.com/your-username/sourcethecode#readme"
+  "homepage": "https://github.com/gv211432/sourcethecode#readme"
 }
