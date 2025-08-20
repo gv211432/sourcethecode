@@ -1,0 +1,46 @@
+{
+  "name": "sourcethecode",
+  "version": "1.0.0",
+  "description": "A powerful CLI tool to download and parse source code from any website, extracting TypeScript, JavaScript, CSS, and other source files",
+  "main": "index.ts",
+  "bin": {
+    "sourcethecode": "./bin/sourcethecode",
+    "stc": "./bin/sourcethecode"
+  },
+  "scripts": {
+    "start": "bun index.ts",
+    "dev": "bun --watch index.ts"
+  },
+  "keywords": [
+    "source-code",
+    "downloader",
+    "parser",
+    "playwright",
+    "cli",
+    "typescript",
+    "javascript",
+    "webpack",
+    "source-maps"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.54.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.5.0",
+    "bun": "^1.2.20",
+    "typescript": "^5.1.6"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/sourcethecode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/sourcethecode/issues"
+  },
+  "homepage": "https://github.com/your-username/sourcethecode#readme"
+}
